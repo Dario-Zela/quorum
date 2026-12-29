@@ -1,16 +1,5 @@
 [
   {
-    "when": "2026-10-29 11:07",
-    "commit": "3d20f0e18b4dae92e676b561e6a63a899753107b",
-    "run_url": "https://github.com/Dario-Zela/quorum/actions/runs/40862526314",
-    "ops": 290497,
-    "errs": 0,
-    "throughput": "1937",
-    "p50": "6.63712ms",
-    "p99": "61.206554ms",
-    "kills": 5
-  },
-  {
     "when": "2026-10-30 11:03",
     "commit": "3d20f0e18b4dae92e676b561e6a63a899753107b",
     "run_url": "https://github.com/Dario-Zela/quorum/actions/runs/41044846118",
@@ -657,6 +646,17 @@
     "throughput": "1722",
     "p50": "9.038459ms",
     "p99": "73.12901ms",
+    "kills": 5
+  },
+  {
+    "when": "2026-12-29 13:04",
+    "commit": "3d20f0e18b4dae92e676b561e6a63a899753107b",
+    "run_url": "https://github.com/Dario-Zela/quorum/actions/runs/52526071300",
+    "ops": 263466,
+    "errs": 0,
+    "throughput": "1756",
+    "p50": "7.608373ms",
+    "p99": "70.237606ms",
     "kills": 5
   }
 ]
